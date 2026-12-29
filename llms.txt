@@ -1,0 +1,14 @@
+# Photon cost of heralding a square GKP grid
+
+**How closely can a Gaussian experiment approximate a square grid state with k photons in the heralding detectors?** For a fixed ideal codeword damped in amplitude by exp(−τN), the optimal squared fidelity tends to **1−exp(−2c)** as τ tends to zero and kτ tends to c.
+
+Read README.md for the physical question and resource costs.
+For the theorem and its assumptions use science/model.md (The photon budget and the stellar projection).
+For derivations use science/proof.md (A Gaussian envelope and the global optimization).
+For the learning sequence use learning/README.md, M01 through M30.
+For attribution use references/RELATED_WORK.md and references/sources.json.
+Run python3 verification/check.py with Python 3.10 or later with NumPy.
+
+For kτ=1 the logical-zero projection gives about 0.858, 0.861 and 0.868 at τ=0.02, 0.01 and 0.005. A finite comb and a number cutoff of 12k test the normalization numerically. The asymptotic optimization is analytic.
+
+Reproduction instructions — verification/README.md

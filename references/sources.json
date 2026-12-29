@@ -1,0 +1,38 @@
+[
+  {
+    "authors": "Christian Weedbrook et al.",
+    "title": "Gaussian Quantum Information",
+    "url": "https://arxiv.org/abs/1110.3234v1",
+    "sections": "§§II.A–C and II.E"
+  },
+  {
+    "authors": "D. Gottesman, A. Kitaev and J. Preskill",
+    "title": "Encoding a qubit in an oscillator",
+    "url": "https://arxiv.org/abs/quant-ph/0008040",
+    "role": "The square stabilizer grid and its logical combs supply the target."
+  },
+  {
+    "authors": "U. Chabaud and S. Mehraban",
+    "title": "Holomorphic representation of quantum computations",
+    "url": "https://quantum-journal.org/papers/q-2022-10-06-831/",
+    "role": "The Bargmann representation and polynomial degree give the stellar description."
+  },
+  {
+    "authors": "O. Hahn et al.",
+    "title": "Assessing non-Gaussian quantum state conversion with the stellar rank",
+    "url": "https://doi.org/10.22331/q-2026-05-05-2095",
+    "role": "The stellar fidelity optimization underlies the finite projection identity."
+  },
+  {
+    "authors": "R. Wang et al.",
+    "title": "Bosonic quantum error-correcting codes with finite stellar rank",
+    "url": "https://arxiv.org/abs/2607.06404",
+    "role": "Numerical finite-rank optimization for damped grids motivates the asymptotic question. The proof here includes escaping Gaussian transformations."
+  },
+  {
+    "authors": "arXiv:2610.41341",
+    "title": "Time-Domain Multiplexing for Resource-Efficient Heralded GKP State Preparation",
+    "url": "https://arxiv.org/abs/2610.41341",
+    "role": "Concrete optical designs involve success and detector costs beyond the conditional count here."
+  }
+]
