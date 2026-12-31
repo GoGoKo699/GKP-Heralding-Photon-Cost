@@ -51,3 +51,9 @@ Thirteen steps connect physical heralding with the projection formula. The rest 
 | M30 | [Which cost has been determined?](../science/proof.md) | Convert the limiting overlap into a count at fixed fidelity and separate the success rate. | M29 |
 
 [Overview](../README.md) · [Bibliography](../references/RELATED_WORK.md) · [Worked check](../verification/check.py)
+
+## Why the best Gaussian frame can move off center
+
+What happens to the best small disk when photon addition suppresses the entire center of the limiting density?
+
+[Starting result](../science/proof.md) · [Solution](../science/photon-added-grid.md) · [Finite example](../verification/check_photon_added_grid.py)

@@ -34,3 +34,7 @@ The errors are uniform in the state by ordering. A negative lower threshold give
 For bounded convergent transformations take the limit then δ down to zero. The limiting density gives no mass to a circle. The preimage of the disk of radius √c has area πc. Among sets of that area the centered disk maximizes h-mass, since every superlevel set of h is a concentric disk. Integrating h there gives 1−exp(−2c). Escaping transformations give zero by the upper inequality. Every sequence approaching the supremum has a subsequence in one of these cases, and choosing the identity attains the centered value. This proves the global claim for the [finite-budget model](model.md).
 
 [Model](model.md) · [Finite check](../verification/check.py) · [Learning guide](../learning/README.md) · [References](../references/RELATED_WORK.md)
+
+## Why the best Gaussian frame can move off center
+
+For a damped square grid with l added photons, l ≥ 1 fixed, a displaced truncation disk improves the small-budget fidelity from order c^(l+1) for plain centered Fock truncation to order c. The optimal coefficient also exceeds what any centered ellipse can attain. See the [derivation and assumptions](photon-added-grid.md).

@@ -12,3 +12,8 @@ Run python3 verification/check.py with Python 3.10 or later with NumPy.
 For kτ=1 the logical-zero projection gives about 0.858, 0.861 and 0.868 at τ=0.02, 0.01 and 0.005. A finite comb and a number cutoff of 12k test the normalization numerically. The asymptotic optimization is analytic.
 
 Reproduction instructions — verification/README.md
+
+## Why the best Gaussian frame can move off center
+
+- [Argument and assumptions](science/photon-added-grid.md) — For a damped square grid with l added photons, l ≥ 1 fixed, a displaced truncation disk improves the small-budget fidelity from order c^(l+1) for plain centered Fock truncation to order c. The optimal coefficient also exceeds what any centered ellipse can attain.
+- [Finite example](verification/check_photon_added_grid.py) — Integrates the limiting density on a displaced small disk by polar midpoint quadrature. It compares three photon numbers to their analytic peak coefficients and does not optimize finite circuits.
